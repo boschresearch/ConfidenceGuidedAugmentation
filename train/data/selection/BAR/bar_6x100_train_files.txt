@@ -1,0 +1,600 @@
+/datasets/BAR/train/climbing_0.jpg 0
+/datasets/BAR/train/climbing_1.jpg 0
+/datasets/BAR/train/climbing_2.jpg 0
+/datasets/BAR/train/climbing_3.jpg 0
+/datasets/BAR/train/climbing_4.jpg 0
+/datasets/BAR/train/climbing_5.jpg 0
+/datasets/BAR/train/climbing_6.jpg 0
+/datasets/BAR/train/climbing_7.jpg 0
+/datasets/BAR/train/climbing_8.jpg 0
+/datasets/BAR/train/climbing_9.jpg 0
+/datasets/BAR/train/climbing_10.jpg 0
+/datasets/BAR/train/climbing_11.jpg 0
+/datasets/BAR/train/climbing_12.jpg 0
+/datasets/BAR/train/climbing_13.jpg 0
+/datasets/BAR/train/climbing_14.jpg 0
+/datasets/BAR/train/climbing_15.jpg 0
+/datasets/BAR/train/climbing_16.jpg 0
+/datasets/BAR/train/climbing_17.jpg 0
+/datasets/BAR/train/climbing_18.jpg 0
+/datasets/BAR/train/climbing_19.jpg 0
+/datasets/BAR/train/climbing_20.jpg 0
+/datasets/BAR/train/climbing_21.jpg 0
+/datasets/BAR/train/climbing_22.jpg 0
+/datasets/BAR/train/climbing_23.jpg 0
+/datasets/BAR/train/climbing_24.jpg 0
+/datasets/BAR/train/climbing_25.jpg 0
+/datasets/BAR/train/climbing_26.jpg 0
+/datasets/BAR/train/climbing_27.jpg 0
+/datasets/BAR/train/climbing_28.jpg 0
+/datasets/BAR/train/climbing_29.jpg 0
+/datasets/BAR/train/climbing_30.jpg 0
+/datasets/BAR/train/climbing_31.jpg 0
+/datasets/BAR/train/climbing_32.jpg 0
+/datasets/BAR/train/climbing_33.jpg 0
+/datasets/BAR/train/climbing_34.jpg 0
+/datasets/BAR/train/climbing_35.jpg 0
+/datasets/BAR/train/climbing_36.jpg 0
+/datasets/BAR/train/climbing_37.jpg 0
+/datasets/BAR/train/climbing_38.jpg 0
+/datasets/BAR/train/climbing_39.jpg 0
+/datasets/BAR/train/climbing_40.jpg 0
+/datasets/BAR/train/climbing_41.jpg 0
+/datasets/BAR/train/climbing_42.jpg 0
+/datasets/BAR/train/climbing_43.jpg 0
+/datasets/BAR/train/climbing_44.jpg 0
+/datasets/BAR/train/climbing_45.jpg 0
+/datasets/BAR/train/climbing_46.jpg 0
+/datasets/BAR/train/climbing_47.jpg 0
+/datasets/BAR/train/climbing_48.jpg 0
+/datasets/BAR/train/climbing_49.jpg 0
+/datasets/BAR/train/climbing_50.jpg 0
+/datasets/BAR/train/climbing_51.jpg 0
+/datasets/BAR/train/climbing_52.jpg 0
+/datasets/BAR/train/climbing_53.jpg 0
+/datasets/BAR/train/climbing_54.jpg 0
+/datasets/BAR/train/climbing_55.jpg 0
+/datasets/BAR/train/climbing_56.jpg 0
+/datasets/BAR/train/climbing_57.jpg 0
+/datasets/BAR/train/climbing_58.jpg 0
+/datasets/BAR/train/climbing_59.jpg 0
+/datasets/BAR/train/climbing_60.jpg 0
+/datasets/BAR/train/climbing_61.jpg 0
+/datasets/BAR/train/climbing_62.jpg 0
+/datasets/BAR/train/climbing_63.jpg 0
+/datasets/BAR/train/climbing_64.jpg 0
+/datasets/BAR/train/climbing_65.jpg 0
+/datasets/BAR/train/climbing_66.jpg 0
+/datasets/BAR/train/climbing_67.jpg 0
+/datasets/BAR/train/climbing_68.jpg 0
+/datasets/BAR/train/climbing_69.jpg 0
+/datasets/BAR/train/climbing_70.jpg 0
+/datasets/BAR/train/climbing_71.jpg 0
+/datasets/BAR/train/climbing_72.jpg 0
+/datasets/BAR/train/climbing_73.jpg 0
+/datasets/BAR/train/climbing_74.jpg 0
+/datasets/BAR/train/climbing_75.jpg 0
+/datasets/BAR/train/climbing_76.jpg 0
+/datasets/BAR/train/climbing_77.jpg 0
+/datasets/BAR/train/climbing_78.jpg 0
+/datasets/BAR/train/climbing_79.jpg 0
+/datasets/BAR/train/climbing_80.jpg 0
+/datasets/BAR/train/climbing_81.jpg 0
+/datasets/BAR/train/climbing_82.jpg 0
+/datasets/BAR/train/climbing_83.jpg 0
+/datasets/BAR/train/climbing_84.jpg 0
+/datasets/BAR/train/climbing_85.jpg 0
+/datasets/BAR/train/climbing_86.jpg 0
+/datasets/BAR/train/climbing_87.jpg 0
+/datasets/BAR/train/climbing_88.jpg 0
+/datasets/BAR/train/climbing_89.jpg 0
+/datasets/BAR/train/climbing_90.jpg 0
+/datasets/BAR/train/climbing_91.jpg 0
+/datasets/BAR/train/climbing_92.jpg 0
+/datasets/BAR/train/climbing_93.jpg 0
+/datasets/BAR/train/climbing_94.jpg 0
+/datasets/BAR/train/climbing_95.jpg 0
+/datasets/BAR/train/climbing_96.jpg 0
+/datasets/BAR/train/climbing_97.jpg 0
+/datasets/BAR/train/climbing_98.jpg 0
+/datasets/BAR/train/climbing_99.jpg 0
+/datasets/BAR/train/diving_0.jpg 1
+/datasets/BAR/train/diving_1.jpg 1
+/datasets/BAR/train/diving_2.jpg 1
+/datasets/BAR/train/diving_3.jpg 1
+/datasets/BAR/train/diving_4.jpg 1
+/datasets/BAR/train/diving_5.jpg 1
+/datasets/BAR/train/diving_6.jpg 1
+/datasets/BAR/train/diving_7.jpg 1
+/datasets/BAR/train/diving_8.jpg 1
+/datasets/BAR/train/diving_9.jpg 1
+/datasets/BAR/train/diving_10.jpg 1
+/datasets/BAR/train/diving_11.jpg 1
+/datasets/BAR/train/diving_12.jpg 1
+/datasets/BAR/train/diving_13.jpg 1
+/datasets/BAR/train/diving_14.jpg 1
+/datasets/BAR/train/diving_15.jpg 1
+/datasets/BAR/train/diving_16.jpg 1
+/datasets/BAR/train/diving_17.jpg 1
+/datasets/BAR/train/diving_18.jpg 1
+/datasets/BAR/train/diving_19.jpg 1
+/datasets/BAR/train/diving_20.jpg 1
+/datasets/BAR/train/diving_21.jpg 1
+/datasets/BAR/train/diving_22.jpg 1
+/datasets/BAR/train/diving_23.jpg 1
+/datasets/BAR/train/diving_24.jpg 1
+/datasets/BAR/train/diving_25.jpg 1
+/datasets/BAR/train/diving_26.jpg 1
+/datasets/BAR/train/diving_27.jpg 1
+/datasets/BAR/train/diving_28.jpg 1
+/datasets/BAR/train/diving_29.jpg 1
+/datasets/BAR/train/diving_30.jpg 1
+/datasets/BAR/train/diving_31.jpg 1
+/datasets/BAR/train/diving_32.jpg 1
+/datasets/BAR/train/diving_33.jpg 1
+/datasets/BAR/train/diving_34.jpg 1
+/datasets/BAR/train/diving_35.jpg 1
+/datasets/BAR/train/diving_36.jpg 1
+/datasets/BAR/train/diving_37.jpg 1
+/datasets/BAR/train/diving_38.jpg 1
+/datasets/BAR/train/diving_39.jpg 1
+/datasets/BAR/train/diving_40.jpg 1
+/datasets/BAR/train/diving_41.jpg 1
+/datasets/BAR/train/diving_42.jpg 1
+/datasets/BAR/train/diving_43.jpg 1
+/datasets/BAR/train/diving_44.jpg 1
+/datasets/BAR/train/diving_45.jpg 1
+/datasets/BAR/train/diving_46.jpg 1
+/datasets/BAR/train/diving_47.jpg 1
+/datasets/BAR/train/diving_48.jpg 1
+/datasets/BAR/train/diving_49.jpg 1
+/datasets/BAR/train/diving_50.jpg 1
+/datasets/BAR/train/diving_51.jpg 1
+/datasets/BAR/train/diving_52.jpg 1
+/datasets/BAR/train/diving_53.jpg 1
+/datasets/BAR/train/diving_54.jpg 1
+/datasets/BAR/train/diving_55.jpg 1
+/datasets/BAR/train/diving_56.jpg 1
+/datasets/BAR/train/diving_57.jpg 1
+/datasets/BAR/train/diving_58.jpg 1
+/datasets/BAR/train/diving_59.jpg 1
+/datasets/BAR/train/diving_60.jpg 1
+/datasets/BAR/train/diving_61.jpg 1
+/datasets/BAR/train/diving_62.jpg 1
+/datasets/BAR/train/diving_63.jpg 1
+/datasets/BAR/train/diving_64.jpg 1
+/datasets/BAR/train/diving_65.jpg 1
+/datasets/BAR/train/diving_66.jpg 1
+/datasets/BAR/train/diving_67.jpg 1
+/datasets/BAR/train/diving_68.jpg 1
+/datasets/BAR/train/diving_69.jpg 1
+/datasets/BAR/train/diving_70.jpg 1
+/datasets/BAR/train/diving_71.jpg 1
+/datasets/BAR/train/diving_72.jpg 1
+/datasets/BAR/train/diving_73.jpg 1
+/datasets/BAR/train/diving_74.jpg 1
+/datasets/BAR/train/diving_75.jpg 1
+/datasets/BAR/train/diving_76.jpg 1
+/datasets/BAR/train/diving_77.jpg 1
+/datasets/BAR/train/diving_78.jpg 1
+/datasets/BAR/train/diving_79.jpg 1
+/datasets/BAR/train/diving_80.jpg 1
+/datasets/BAR/train/diving_81.jpg 1
+/datasets/BAR/train/diving_82.jpg 1
+/datasets/BAR/train/diving_83.jpg 1
+/datasets/BAR/train/diving_84.jpg 1
+/datasets/BAR/train/diving_85.jpg 1
+/datasets/BAR/train/diving_86.jpg 1
+/datasets/BAR/train/diving_87.jpg 1
+/datasets/BAR/train/diving_88.jpg 1
+/datasets/BAR/train/diving_89.jpg 1
+/datasets/BAR/train/diving_90.jpg 1
+/datasets/BAR/train/diving_91.jpg 1
+/datasets/BAR/train/diving_92.jpg 1
+/datasets/BAR/train/diving_93.jpg 1
+/datasets/BAR/train/diving_94.jpg 1
+/datasets/BAR/train/diving_95.jpg 1
+/datasets/BAR/train/diving_96.jpg 1
+/datasets/BAR/train/diving_97.jpg 1
+/datasets/BAR/train/diving_98.jpg 1
+/datasets/BAR/train/diving_99.jpg 1
+/datasets/BAR/train/fishing_0.jpg 2
+/datasets/BAR/train/fishing_1.jpg 2
+/datasets/BAR/train/fishing_2.jpg 2
+/datasets/BAR/train/fishing_3.jpg 2
+/datasets/BAR/train/fishing_4.jpg 2
+/datasets/BAR/train/fishing_5.jpg 2
+/datasets/BAR/train/fishing_6.jpg 2
+/datasets/BAR/train/fishing_7.jpg 2
+/datasets/BAR/train/fishing_8.jpg 2
+/datasets/BAR/train/fishing_9.jpg 2
+/datasets/BAR/train/fishing_10.jpg 2
+/datasets/BAR/train/fishing_11.jpg 2
+/datasets/BAR/train/fishing_12.jpg 2
+/datasets/BAR/train/fishing_13.jpg 2
+/datasets/BAR/train/fishing_14.jpg 2
+/datasets/BAR/train/fishing_15.jpg 2
+/datasets/BAR/train/fishing_16.jpg 2
+/datasets/BAR/train/fishing_17.jpg 2
+/datasets/BAR/train/fishing_18.jpg 2
+/datasets/BAR/train/fishing_19.jpg 2
+/datasets/BAR/train/fishing_20.jpg 2
+/datasets/BAR/train/fishing_21.jpg 2
+/datasets/BAR/train/fishing_22.jpg 2
+/datasets/BAR/train/fishing_23.jpg 2
+/datasets/BAR/train/fishing_24.jpg 2
+/datasets/BAR/train/fishing_25.jpg 2
+/datasets/BAR/train/fishing_26.jpg 2
+/datasets/BAR/train/fishing_27.jpg 2
+/datasets/BAR/train/fishing_28.jpg 2
+/datasets/BAR/train/fishing_29.jpg 2
+/datasets/BAR/train/fishing_30.jpg 2
+/datasets/BAR/train/fishing_31.jpg 2
+/datasets/BAR/train/fishing_32.jpg 2
+/datasets/BAR/train/fishing_33.jpg 2
+/datasets/BAR/train/fishing_34.jpg 2
+/datasets/BAR/train/fishing_35.jpg 2
+/datasets/BAR/train/fishing_36.jpg 2
+/datasets/BAR/train/fishing_37.jpg 2
+/datasets/BAR/train/fishing_38.jpg 2
+/datasets/BAR/train/fishing_39.jpg 2
+/datasets/BAR/train/fishing_40.jpg 2
+/datasets/BAR/train/fishing_41.jpg 2
+/datasets/BAR/train/fishing_42.jpg 2
+/datasets/BAR/train/fishing_43.jpg 2
+/datasets/BAR/train/fishing_44.jpg 2
+/datasets/BAR/train/fishing_45.jpg 2
+/datasets/BAR/train/fishing_46.jpg 2
+/datasets/BAR/train/fishing_47.jpg 2
+/datasets/BAR/train/fishing_48.jpg 2
+/datasets/BAR/train/fishing_49.jpg 2
+/datasets/BAR/train/fishing_50.jpg 2
+/datasets/BAR/train/fishing_51.jpg 2
+/datasets/BAR/train/fishing_52.jpg 2
+/datasets/BAR/train/fishing_53.jpg 2
+/datasets/BAR/train/fishing_54.jpg 2
+/datasets/BAR/train/fishing_55.jpg 2
+/datasets/BAR/train/fishing_56.jpg 2
+/datasets/BAR/train/fishing_57.jpg 2
+/datasets/BAR/train/fishing_58.jpg 2
+/datasets/BAR/train/fishing_59.jpg 2
+/datasets/BAR/train/fishing_60.jpg 2
+/datasets/BAR/train/fishing_61.jpg 2
+/datasets/BAR/train/fishing_62.jpg 2
+/datasets/BAR/train/fishing_63.jpg 2
+/datasets/BAR/train/fishing_64.jpg 2
+/datasets/BAR/train/fishing_65.jpg 2
+/datasets/BAR/train/fishing_66.jpg 2
+/datasets/BAR/train/fishing_67.jpg 2
+/datasets/BAR/train/fishing_68.jpg 2
+/datasets/BAR/train/fishing_69.jpg 2
+/datasets/BAR/train/fishing_70.jpg 2
+/datasets/BAR/train/fishing_71.jpg 2
+/datasets/BAR/train/fishing_72.jpg 2
+/datasets/BAR/train/fishing_73.jpg 2
+/datasets/BAR/train/fishing_74.jpg 2
+/datasets/BAR/train/fishing_75.jpg 2
+/datasets/BAR/train/fishing_76.jpg 2
+/datasets/BAR/train/fishing_77.jpg 2
+/datasets/BAR/train/fishing_78.jpg 2
+/datasets/BAR/train/fishing_79.jpg 2
+/datasets/BAR/train/fishing_80.jpg 2
+/datasets/BAR/train/fishing_81.jpg 2
+/datasets/BAR/train/fishing_82.jpg 2
+/datasets/BAR/train/fishing_83.jpg 2
+/datasets/BAR/train/fishing_84.jpg 2
+/datasets/BAR/train/fishing_85.jpg 2
+/datasets/BAR/train/fishing_86.jpg 2
+/datasets/BAR/train/fishing_87.jpg 2
+/datasets/BAR/train/fishing_88.jpg 2
+/datasets/BAR/train/fishing_89.jpg 2
+/datasets/BAR/train/fishing_90.jpg 2
+/datasets/BAR/train/fishing_91.jpg 2
+/datasets/BAR/train/fishing_92.jpg 2
+/datasets/BAR/train/fishing_93.jpg 2
+/datasets/BAR/train/fishing_94.jpg 2
+/datasets/BAR/train/fishing_95.jpg 2
+/datasets/BAR/train/fishing_96.jpg 2
+/datasets/BAR/train/fishing_97.jpg 2
+/datasets/BAR/train/fishing_98.jpg 2
+/datasets/BAR/train/fishing_99.jpg 2
+/datasets/BAR/train/pole vaulting_0.jpg 3
+/datasets/BAR/train/pole vaulting_1.jpg 3
+/datasets/BAR/train/pole vaulting_2.jpg 3
+/datasets/BAR/train/pole vaulting_3.jpg 3
+/datasets/BAR/train/pole vaulting_4.jpg 3
+/datasets/BAR/train/pole vaulting_5.jpg 3
+/datasets/BAR/train/pole vaulting_6.jpg 3
+/datasets/BAR/train/pole vaulting_7.jpg 3
+/datasets/BAR/train/pole vaulting_8.jpg 3
+/datasets/BAR/train/pole vaulting_9.jpg 3
+/datasets/BAR/train/pole vaulting_10.jpg 3
+/datasets/BAR/train/pole vaulting_11.jpg 3
+/datasets/BAR/train/pole vaulting_12.jpg 3
+/datasets/BAR/train/pole vaulting_13.jpg 3
+/datasets/BAR/train/pole vaulting_14.jpg 3
+/datasets/BAR/train/pole vaulting_15.jpg 3
+/datasets/BAR/train/pole vaulting_16.jpg 3
+/datasets/BAR/train/pole vaulting_17.jpg 3
+/datasets/BAR/train/pole vaulting_18.jpg 3
+/datasets/BAR/train/pole vaulting_19.jpg 3
+/datasets/BAR/train/pole vaulting_20.jpg 3
+/datasets/BAR/train/pole vaulting_21.jpg 3
+/datasets/BAR/train/pole vaulting_22.jpg 3
+/datasets/BAR/train/pole vaulting_23.jpg 3
+/datasets/BAR/train/pole vaulting_24.jpg 3
+/datasets/BAR/train/pole vaulting_25.jpg 3
+/datasets/BAR/train/pole vaulting_26.jpg 3
+/datasets/BAR/train/pole vaulting_27.jpg 3
+/datasets/BAR/train/pole vaulting_28.jpg 3
+/datasets/BAR/train/pole vaulting_29.jpg 3
+/datasets/BAR/train/pole vaulting_30.jpg 3
+/datasets/BAR/train/pole vaulting_31.jpg 3
+/datasets/BAR/train/pole vaulting_32.jpg 3
+/datasets/BAR/train/pole vaulting_33.jpg 3
+/datasets/BAR/train/pole vaulting_34.jpg 3
+/datasets/BAR/train/pole vaulting_35.jpg 3
+/datasets/BAR/train/pole vaulting_36.jpg 3
+/datasets/BAR/train/pole vaulting_37.jpg 3
+/datasets/BAR/train/pole vaulting_38.jpg 3
+/datasets/BAR/train/pole vaulting_39.jpg 3
+/datasets/BAR/train/pole vaulting_40.jpg 3
+/datasets/BAR/train/pole vaulting_41.jpg 3
+/datasets/BAR/train/pole vaulting_42.jpg 3
+/datasets/BAR/train/pole vaulting_43.jpg 3
+/datasets/BAR/train/pole vaulting_44.jpg 3
+/datasets/BAR/train/pole vaulting_45.jpg 3
+/datasets/BAR/train/pole vaulting_46.jpg 3
+/datasets/BAR/train/pole vaulting_47.jpg 3
+/datasets/BAR/train/pole vaulting_48.jpg 3
+/datasets/BAR/train/pole vaulting_49.jpg 3
+/datasets/BAR/train/pole vaulting_50.jpg 3
+/datasets/BAR/train/pole vaulting_51.jpg 3
+/datasets/BAR/train/pole vaulting_52.jpg 3
+/datasets/BAR/train/pole vaulting_53.jpg 3
+/datasets/BAR/train/pole vaulting_54.jpg 3
+/datasets/BAR/train/pole vaulting_55.jpg 3
+/datasets/BAR/train/pole vaulting_56.jpg 3
+/datasets/BAR/train/pole vaulting_57.jpg 3
+/datasets/BAR/train/pole vaulting_58.jpg 3
+/datasets/BAR/train/pole vaulting_59.jpg 3
+/datasets/BAR/train/pole vaulting_60.jpg 3
+/datasets/BAR/train/pole vaulting_61.jpg 3
+/datasets/BAR/train/pole vaulting_62.jpg 3
+/datasets/BAR/train/pole vaulting_63.jpg 3
+/datasets/BAR/train/pole vaulting_64.jpg 3
+/datasets/BAR/train/pole vaulting_65.jpg 3
+/datasets/BAR/train/pole vaulting_66.jpg 3
+/datasets/BAR/train/pole vaulting_67.jpg 3
+/datasets/BAR/train/pole vaulting_68.jpg 3
+/datasets/BAR/train/pole vaulting_69.jpg 3
+/datasets/BAR/train/pole vaulting_70.jpg 3
+/datasets/BAR/train/pole vaulting_71.jpg 3
+/datasets/BAR/train/pole vaulting_72.jpg 3
+/datasets/BAR/train/pole vaulting_73.jpg 3
+/datasets/BAR/train/pole vaulting_74.jpg 3
+/datasets/BAR/train/pole vaulting_75.jpg 3
+/datasets/BAR/train/pole vaulting_76.jpg 3
+/datasets/BAR/train/pole vaulting_77.jpg 3
+/datasets/BAR/train/pole vaulting_78.jpg 3
+/datasets/BAR/train/pole vaulting_79.jpg 3
+/datasets/BAR/train/pole vaulting_80.jpg 3
+/datasets/BAR/train/pole vaulting_81.jpg 3
+/datasets/BAR/train/pole vaulting_82.jpg 3
+/datasets/BAR/train/pole vaulting_83.jpg 3
+/datasets/BAR/train/pole vaulting_84.jpg 3
+/datasets/BAR/train/pole vaulting_85.jpg 3
+/datasets/BAR/train/pole vaulting_86.jpg 3
+/datasets/BAR/train/pole vaulting_87.jpg 3
+/datasets/BAR/train/pole vaulting_88.jpg 3
+/datasets/BAR/train/pole vaulting_89.jpg 3
+/datasets/BAR/train/pole vaulting_90.jpg 3
+/datasets/BAR/train/pole vaulting_91.jpg 3
+/datasets/BAR/train/pole vaulting_92.jpg 3
+/datasets/BAR/train/pole vaulting_93.jpg 3
+/datasets/BAR/train/pole vaulting_94.jpg 3
+/datasets/BAR/train/pole vaulting_95.jpg 3
+/datasets/BAR/train/pole vaulting_96.jpg 3
+/datasets/BAR/train/pole vaulting_97.jpg 3
+/datasets/BAR/train/pole vaulting_98.jpg 3
+/datasets/BAR/train/pole vaulting_99.jpg 3
+/datasets/BAR/train/racing_0.jpg 4
+/datasets/BAR/train/racing_1.jpg 4
+/datasets/BAR/train/racing_2.jpg 4
+/datasets/BAR/train/racing_3.jpg 4
+/datasets/BAR/train/racing_4.jpg 4
+/datasets/BAR/train/racing_5.jpg 4
+/datasets/BAR/train/racing_6.jpg 4
+/datasets/BAR/train/racing_7.jpg 4
+/datasets/BAR/train/racing_8.jpg 4
+/datasets/BAR/train/racing_9.jpg 4
+/datasets/BAR/train/racing_10.jpg 4
+/datasets/BAR/train/racing_11.jpg 4
+/datasets/BAR/train/racing_12.jpg 4
+/datasets/BAR/train/racing_13.jpg 4
+/datasets/BAR/train/racing_14.jpg 4
+/datasets/BAR/train/racing_15.jpg 4
+/datasets/BAR/train/racing_16.jpg 4
+/datasets/BAR/train/racing_17.jpg 4
+/datasets/BAR/train/racing_18.jpg 4
+/datasets/BAR/train/racing_19.jpg 4
+/datasets/BAR/train/racing_20.jpg 4
+/datasets/BAR/train/racing_21.jpg 4
+/datasets/BAR/train/racing_22.jpg 4
+/datasets/BAR/train/racing_23.jpg 4
+/datasets/BAR/train/racing_24.jpg 4
+/datasets/BAR/train/racing_25.jpg 4
+/datasets/BAR/train/racing_26.jpg 4
+/datasets/BAR/train/racing_27.jpg 4
+/datasets/BAR/train/racing_28.jpg 4
+/datasets/BAR/train/racing_29.jpg 4
+/datasets/BAR/train/racing_30.jpg 4
+/datasets/BAR/train/racing_31.jpg 4
+/datasets/BAR/train/racing_32.jpg 4
+/datasets/BAR/train/racing_33.jpg 4
+/datasets/BAR/train/racing_34.jpg 4
+/datasets/BAR/train/racing_35.jpg 4
+/datasets/BAR/train/racing_36.jpg 4
+/datasets/BAR/train/racing_37.jpg 4
+/datasets/BAR/train/racing_38.jpg 4
+/datasets/BAR/train/racing_39.jpg 4
+/datasets/BAR/train/racing_40.jpg 4
+/datasets/BAR/train/racing_41.jpg 4
+/datasets/BAR/train/racing_42.jpg 4
+/datasets/BAR/train/racing_43.jpg 4
+/datasets/BAR/train/racing_44.jpg 4
+/datasets/BAR/train/racing_45.jpg 4
+/datasets/BAR/train/racing_46.jpg 4
+/datasets/BAR/train/racing_47.jpg 4
+/datasets/BAR/train/racing_48.jpg 4
+/datasets/BAR/train/racing_49.jpg 4
+/datasets/BAR/train/racing_50.jpg 4
+/datasets/BAR/train/racing_51.jpg 4
+/datasets/BAR/train/racing_52.jpg 4
+/datasets/BAR/train/racing_53.jpg 4
+/datasets/BAR/train/racing_54.jpg 4
+/datasets/BAR/train/racing_55.jpg 4
+/datasets/BAR/train/racing_56.jpg 4
+/datasets/BAR/train/racing_57.jpg 4
+/datasets/BAR/train/racing_58.jpg 4
+/datasets/BAR/train/racing_59.jpg 4
+/datasets/BAR/train/racing_60.jpg 4
+/datasets/BAR/train/racing_61.jpg 4
+/datasets/BAR/train/racing_62.jpg 4
+/datasets/BAR/train/racing_63.jpg 4
+/datasets/BAR/train/racing_64.jpg 4
+/datasets/BAR/train/racing_65.jpg 4
+/datasets/BAR/train/racing_66.jpg 4
+/datasets/BAR/train/racing_67.jpg 4
+/datasets/BAR/train/racing_68.jpg 4
+/datasets/BAR/train/racing_69.jpg 4
+/datasets/BAR/train/racing_70.jpg 4
+/datasets/BAR/train/racing_71.jpg 4
+/datasets/BAR/train/racing_72.jpg 4
+/datasets/BAR/train/racing_73.jpg 4
+/datasets/BAR/train/racing_74.jpg 4
+/datasets/BAR/train/racing_75.jpg 4
+/datasets/BAR/train/racing_76.jpg 4
+/datasets/BAR/train/racing_77.jpg 4
+/datasets/BAR/train/racing_78.jpg 4
+/datasets/BAR/train/racing_79.jpg 4
+/datasets/BAR/train/racing_80.jpg 4
+/datasets/BAR/train/racing_81.jpg 4
+/datasets/BAR/train/racing_82.jpg 4
+/datasets/BAR/train/racing_83.jpg 4
+/datasets/BAR/train/racing_84.jpg 4
+/datasets/BAR/train/racing_85.jpg 4
+/datasets/BAR/train/racing_86.jpg 4
+/datasets/BAR/train/racing_87.jpg 4
+/datasets/BAR/train/racing_88.jpg 4
+/datasets/BAR/train/racing_89.jpg 4
+/datasets/BAR/train/racing_90.jpg 4
+/datasets/BAR/train/racing_91.jpg 4
+/datasets/BAR/train/racing_92.jpg 4
+/datasets/BAR/train/racing_93.jpg 4
+/datasets/BAR/train/racing_94.jpg 4
+/datasets/BAR/train/racing_95.jpg 4
+/datasets/BAR/train/racing_96.jpg 4
+/datasets/BAR/train/racing_97.jpg 4
+/datasets/BAR/train/racing_98.jpg 4
+/datasets/BAR/train/racing_99.jpg 4
+/datasets/BAR/train/throwing_0.jpg 5
+/datasets/BAR/train/throwing_1.jpg 5
+/datasets/BAR/train/throwing_2.jpg 5
+/datasets/BAR/train/throwing_3.jpg 5
+/datasets/BAR/train/throwing_4.jpg 5
+/datasets/BAR/train/throwing_5.jpg 5
+/datasets/BAR/train/throwing_6.jpg 5
+/datasets/BAR/train/throwing_7.jpg 5
+/datasets/BAR/train/throwing_8.jpg 5
+/datasets/BAR/train/throwing_9.jpg 5
+/datasets/BAR/train/throwing_10.jpg 5
+/datasets/BAR/train/throwing_11.jpg 5
+/datasets/BAR/train/throwing_12.jpg 5
+/datasets/BAR/train/throwing_13.jpg 5
+/datasets/BAR/train/throwing_14.jpg 5
+/datasets/BAR/train/throwing_15.jpg 5
+/datasets/BAR/train/throwing_16.jpg 5
+/datasets/BAR/train/throwing_17.jpg 5
+/datasets/BAR/train/throwing_18.jpg 5
+/datasets/BAR/train/throwing_19.jpg 5
+/datasets/BAR/train/throwing_20.jpg 5
+/datasets/BAR/train/throwing_21.jpg 5
+/datasets/BAR/train/throwing_22.jpg 5
+/datasets/BAR/train/throwing_23.jpg 5
+/datasets/BAR/train/throwing_24.jpg 5
+/datasets/BAR/train/throwing_25.jpg 5
+/datasets/BAR/train/throwing_26.jpg 5
+/datasets/BAR/train/throwing_27.jpg 5
+/datasets/BAR/train/throwing_28.jpg 5
+/datasets/BAR/train/throwing_29.jpg 5
+/datasets/BAR/train/throwing_30.jpg 5
+/datasets/BAR/train/throwing_31.jpg 5
+/datasets/BAR/train/throwing_32.jpg 5
+/datasets/BAR/train/throwing_33.jpg 5
+/datasets/BAR/train/throwing_34.jpg 5
+/datasets/BAR/train/throwing_35.jpg 5
+/datasets/BAR/train/throwing_36.jpg 5
+/datasets/BAR/train/throwing_37.jpg 5
+/datasets/BAR/train/throwing_38.jpg 5
+/datasets/BAR/train/throwing_39.jpg 5
+/datasets/BAR/train/throwing_40.jpg 5
+/datasets/BAR/train/throwing_41.jpg 5
+/datasets/BAR/train/throwing_42.jpg 5
+/datasets/BAR/train/throwing_43.jpg 5
+/datasets/BAR/train/throwing_44.jpg 5
+/datasets/BAR/train/throwing_45.jpg 5
+/datasets/BAR/train/throwing_46.jpg 5
+/datasets/BAR/train/throwing_47.jpg 5
+/datasets/BAR/train/throwing_48.jpg 5
+/datasets/BAR/train/throwing_49.jpg 5
+/datasets/BAR/train/throwing_50.jpg 5
+/datasets/BAR/train/throwing_51.jpg 5
+/datasets/BAR/train/throwing_52.jpg 5
+/datasets/BAR/train/throwing_53.jpg 5
+/datasets/BAR/train/throwing_54.jpg 5
+/datasets/BAR/train/throwing_55.jpg 5
+/datasets/BAR/train/throwing_56.jpg 5
+/datasets/BAR/train/throwing_57.jpg 5
+/datasets/BAR/train/throwing_58.jpg 5
+/datasets/BAR/train/throwing_59.jpg 5
+/datasets/BAR/train/throwing_60.jpg 5
+/datasets/BAR/train/throwing_61.jpg 5
+/datasets/BAR/train/throwing_62.jpg 5
+/datasets/BAR/train/throwing_63.jpg 5
+/datasets/BAR/train/throwing_64.jpg 5
+/datasets/BAR/train/throwing_65.jpg 5
+/datasets/BAR/train/throwing_66.jpg 5
+/datasets/BAR/train/throwing_67.jpg 5
+/datasets/BAR/train/throwing_68.jpg 5
+/datasets/BAR/train/throwing_69.jpg 5
+/datasets/BAR/train/throwing_70.jpg 5
+/datasets/BAR/train/throwing_71.jpg 5
+/datasets/BAR/train/throwing_72.jpg 5
+/datasets/BAR/train/throwing_73.jpg 5
+/datasets/BAR/train/throwing_74.jpg 5
+/datasets/BAR/train/throwing_75.jpg 5
+/datasets/BAR/train/throwing_76.jpg 5
+/datasets/BAR/train/throwing_77.jpg 5
+/datasets/BAR/train/throwing_78.jpg 5
+/datasets/BAR/train/throwing_79.jpg 5
+/datasets/BAR/train/throwing_80.jpg 5
+/datasets/BAR/train/throwing_81.jpg 5
+/datasets/BAR/train/throwing_82.jpg 5
+/datasets/BAR/train/throwing_83.jpg 5
+/datasets/BAR/train/throwing_84.jpg 5
+/datasets/BAR/train/throwing_85.jpg 5
+/datasets/BAR/train/throwing_86.jpg 5
+/datasets/BAR/train/throwing_87.jpg 5
+/datasets/BAR/train/throwing_88.jpg 5
+/datasets/BAR/train/throwing_89.jpg 5
+/datasets/BAR/train/throwing_90.jpg 5
+/datasets/BAR/train/throwing_91.jpg 5
+/datasets/BAR/train/throwing_92.jpg 5
+/datasets/BAR/train/throwing_93.jpg 5
+/datasets/BAR/train/throwing_94.jpg 5
+/datasets/BAR/train/throwing_95.jpg 5
+/datasets/BAR/train/throwing_96.jpg 5
+/datasets/BAR/train/throwing_97.jpg 5
+/datasets/BAR/train/throwing_98.jpg 5
+/datasets/BAR/train/throwing_99.jpg 5

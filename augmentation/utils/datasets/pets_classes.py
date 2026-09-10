@@ -1,0 +1,3 @@
+IDX2NAME = {"abyssinian": 0,"american bulldog": 1,"american pit bull terrier": 2,"basset hound": 3,"beagle": 4,"bengal": 5,"birman": 6,"bombay": 7,"boxer": 8,"british shorthair": 9,"chihuahua": 10,"egyptian mau": 11,"english cocker spaniel": 12,"english setter": 13,"german shorthaired": 14,"great pyrenees": 15,"havanese": 16,"japanese chin": 17,"keeshond": 18,"leonberger": 19,"maine coon": 20,"miniature pinscher": 21,"newfoundland": 22,"persian": 23,"pomeranian": 24,"pug": 25,"ragdoll": 26,"russian blue": 27,"saint bernard": 28,"samoyed": 29,"scottish terrier": 30,"shiba inu": 31,"siamese": 32,"sphynx": 33,"staffordshire bull terrier": 34,"wheaten terrier": 35,"yorkshire terrier": 36}
+
+IDX2NAME = {item: key for key, item in IDX2NAME.items()}
